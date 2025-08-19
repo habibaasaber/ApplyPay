@@ -1,0 +1,4 @@
+:root { font-family: -apple-system, system-ui, Segoe UI, Roboto, Helvetica, Arial, sans-serif; }
+body { margin: 0; padding: 2rem; }
+main { max-width: 680px; margin: 0 auto; }
+#apple-pay-container { margin-top: 1rem; }
